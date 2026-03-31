@@ -37,13 +37,8 @@ def completar_carton_medico(datos):
     nombre_completo = datos.get("nombre_completo")
     edad = datos.get("edad")
 
-    apellido, nombre = separar_apellido_nombre(nombre_completo)
-
-    if apellido:
-        escribir_en_una_linea(ws_f, "C9", apellido, horizontal="center")
-
-    if nombre:
-        escribir_en_una_linea(ws_f, "C10", nombre, horizontal="center")
+    if nombre_completo:
+         escribir_en_una_linea(ws_f, "C9", nombre_completo, horizontal="center")
 
     if edad is not None:
         ws_f["I9"] = edad
